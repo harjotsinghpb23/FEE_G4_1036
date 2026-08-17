@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webpage</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    font-family:"Lucida Sans", sans-serif;
+    font-size:25px;
+}
+
+/* Header */
+header{
+    background:darkred;
+    color:white;
+    padding:20px 30px;      /* Reduced height */
+}
+
+/* Middle Section */
+main{
+    flex:1;
+    display:flex;
+}
+
+/* Left Part */
+.left{
+    flex:1;
+    background:#f4f4f4;
+    border-right:4px solid white; /* Partition line */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Right Part */
+.right{
+    flex:1;
+    background:#d9f2ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Footer */
+footer{
+    background:darkred;
+    color:white;
+    padding:20px 30px;      /* Reduced height */
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    HEADER / NAVBAR
+</header>
+
+<main>
+    <div class="left">
+        LEFT SECTION
+    </div>
+
+    <div class="right">
+        RIGHT SECTION
+    </div>
+</main>
+
+<footer>
+    FOOTER
+</footer>
+
+</body>
+</html>
